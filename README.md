@@ -36,10 +36,12 @@ Data pulled and combined from a taxi trip database plus external weather records
 ```
 zuber-ridesharing/
 ├── README.md
-├── notebooks/
+├── Notebooks/
 │   └── zuber_analysis.ipynb
 ├── data/
-│   └── (CSV files: trips_by_company.csv, dropoffs_by_neighborhood.csv, loop_to_ohare.csv)
+│   ├── project_sql_result_01.csv
+│   ├── project_sql_result_04.csv
+│   └── project_sql_result_07.csv
 └── requirements.txt
 ```
 
@@ -56,7 +58,7 @@ zuber-ridesharing/
    ```
 3. Launch Jupyter and open the notebook:
    ```bash
-   jupyter notebook notebooks/zuber_analysis.ipynb
+   jupyter notebook Notebooks/zuber_analysis.ipynb
    ```
 4. Run all cells in order. The notebook expects the CSV files to be present in the `data/` folder.
 
@@ -67,4 +69,4 @@ zuber-ridesharing/
 ## Author
 
 Sebastian Brazile — Data Analyst
-[LinkedIn] · [GitHub] · [Email]
+[LinkedIn](https://www.linkedin.com/in/sebastianbrazile/) · [GitHub](https://github.com/sebastianbraz) · [sebastianbrazile@gmail.com](mailto:sebastianbrazile@gmail.com)
